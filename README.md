@@ -49,7 +49,7 @@ bash build.sh
 
 ### 素材说明（重要）
 
-原生版运行需要 `Assets/` 下 39 张 PNG（`plant-0.png` … `plant-36.png`、`drop.png`、`parts.png`）和 3 个 WAV 音效（`tap.wav`、`land.wav`、`sand.wav`）。**这批素材二进制尚未随仓库发布**，目前仓库里只有素材清单 `Assets/manifest.json`（含每张图的 SHA-256 与字节数）和音效设计说明 `AudioDesign.md`。素材补齐前，`build.sh` 无法打出完整可运行的 App；网页版可直接体验完整玩法。App 图标（.icns）也尚未定义。
+原生版运行需要 `Assets/` 下 39 张 PNG（`plant-0.png` … `plant-36.png`、`drop.png`、`parts.png`）和 3 个 WAV 音效（`tap.wav`、`land.wav`、`sand.wav`）。39 张 PNG 已随仓库发布，并与 `Assets/manifest.json` 的 SHA-256 与字节数逐一核对一致；3 个 WAV 暂未发布（设计说明见 `AudioDesign.md`），缺音效不影响构建运行。App 图标（.icns）尚未定义。
 
 ## AI 与人工分工
 
@@ -65,7 +65,7 @@ Sources/        Swift 源码（AppKit，无第三方依赖）
 Info.plist      应用配置
 build.sh        构建脚本
 AudioDesign.md  音效设计说明
-Assets/         素材清单（manifest.json，二进制待补齐）
+Assets/         39 张 PNG 素材 + manifest.json（WAV 待补齐）
 docs/images/    展示图与成长图谱
 docs/原版README.md  开发过程原始记录
 ```
